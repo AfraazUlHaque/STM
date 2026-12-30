@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "cd stm-monorepo && npx --yes pnpm@9 install --no-frozen-lockfile",
+  "buildCommand": "cd stm-monorepo && npx --yes pnpm@9 --filter control-center build",
+  "outputDirectory": "stm-monorepo/cloud/applications/control-center/dist"
+}
