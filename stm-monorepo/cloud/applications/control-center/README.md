@@ -1,5 +1,7 @@
 # Control centre
 
+**Live demo:** https://afraazulhaque.github.io/STM/
+
 A browser dashboard for one STM junction. It runs the real Layer 3 engine
 (`edge/layer3-decision`) against simulated traffic, so it needs no backend.
 

@@ -4,6 +4,8 @@ A city-scale platform that senses road conditions, optimizes traffic-signal timi
 time, and provides a secure emergency **Green Corridor** — organized as five layers and two
 cross-cutting spines over a deterministic safety core.
 
+**Live demo:** https://afraazulhaque.github.io/STM/ runs the Layer 3 engine in the browser on simulated traffic.
+
 > **Naming.** The *system* is **STM**. **GatiShakti / ATMS Delhi** is the product/deployment
 > brand (used in the UI + design system). Repo: `stm-monorepo`.
 
